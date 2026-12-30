@@ -3,7 +3,7 @@
   "name": "Window Echo",
   "description": "Inherit the size, position and monitor of existing windows.",
   "shell-version": ["50"],
-  "version": 1,
+  "version": 2,
   "settings-schema": "org.gnome.shell.extensions.window-echo",
   "url": "https://github.com/omidkh68/gnome-window-echo"
 }

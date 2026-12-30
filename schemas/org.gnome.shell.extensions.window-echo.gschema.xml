@@ -14,5 +14,11 @@
   <key name="inherit-maximized" type="b"><default>true</default><summary>Inherit maximized state</summary></key>
   <key name="ignore-dialogs" type="b"><default>true</default><summary>Ignore standalone dialogs</summary></key>
   <key name="excluded-apps" type="as"><default>[]</default><summary>Excluded desktop IDs or WM classes</summary></key>
+  <key name="tiling-enabled" type="b"><default>false</default><summary>Enable adaptive auto-tiling</summary></key>
+  <key name="tiling-apps" type="as"><default>['org.wezfurlong.wezterm.desktop', 'wezterm']</default><summary>Opt-in desktop IDs or WM classes</summary></key>
+  <key name="tiling-layout-2" type="s"><choices><choice value="two-columns"/><choice value="two-rows"/></choices><default>'two-columns'</default><summary>Two-window layout</summary></key>
+  <key name="tiling-layout-3" type="s"><choices><choice value="three-top"/><choice value="three-bottom"/><choice value="three-left"/><choice value="three-right"/></choices><default>'three-left'</default><summary>Three-window layout</summary></key>
+  <key name="tiling-layout-4" type="s"><choices><choice value="four-grid"/></choices><default>'four-grid'</default><summary>Four-window layout</summary></key>
+  <key name="tiling-gap" type="i"><range min="0" max="32"/><default>8</default><summary>Gap between tiles and work area edges</summary></key>
  </schema>
 </schemalist>
