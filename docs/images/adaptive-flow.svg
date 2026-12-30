@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 182" width="900" height="182" role="img" aria-labelledby="title desc">
+<title id="title">Adaptive tiling as windows open</title><desc id="desc">One window keeps its original position. Two, three and four use the selected count-specific layout.</desc>
+<rect width="900" height="182" rx="12" fill="#15191e"/>
+<rect x="20" y="18" width="188" height="110" rx="7" fill="#20252a" stroke="#53616b"/>
+<rect x="44" y="36" width="132" height="76" rx="6" fill="#579e87" stroke="#84bda9" stroke-width="1"/>
+<text x="110" y="74" fill="#fff" font-family="system-ui,sans-serif" font-size="21" font-weight="600" text-anchor="middle" dominant-baseline="central">1</text>
+<text x="114" y="152" fill="#cbd5df" font-family="system-ui,sans-serif" font-size="13" text-anchor="middle">1 window · unchanged</text>
+<path d="M216 73h18m-5 -5 5 5-5 5" stroke="#96a7b4" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="246" y="18" width="188" height="110" rx="7" fill="#20252a" stroke="#53616b"/>
+<rect x="251" y="23" width="86" height="100" rx="6" fill="#579e87" stroke="#84bda9" stroke-width="1"/>
+<text x="294" y="73" fill="#fff" font-family="system-ui,sans-serif" font-size="21" font-weight="600" text-anchor="middle" dominant-baseline="central">1</text>
+<rect x="342" y="23" width="87" height="100" rx="6" fill="#3d6577" stroke="#648396" stroke-width="1"/>
+<text x="385.5" y="73" fill="#fff" font-family="system-ui,sans-serif" font-size="21" font-weight="600" text-anchor="middle" dominant-baseline="central">2</text>
+<text x="340" y="152" fill="#cbd5df" font-family="system-ui,sans-serif" font-size="13" text-anchor="middle">2 windows · split</text>
+<path d="M442 73h18m-5 -5 5 5-5 5" stroke="#96a7b4" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="472" y="18" width="188" height="110" rx="7" fill="#20252a" stroke="#53616b"/>
+<rect x="477" y="23" width="86" height="100" rx="6" fill="#579e87" stroke="#84bda9" stroke-width="1"/>
+<text x="520" y="73" fill="#fff" font-family="system-ui,sans-serif" font-size="21" font-weight="600" text-anchor="middle" dominant-baseline="central">1</text>
+<rect x="568" y="23" width="87" height="47" rx="6" fill="#3d6577" stroke="#648396" stroke-width="1"/>
+<text x="611.5" y="46.5" fill="#fff" font-family="system-ui,sans-serif" font-size="21" font-weight="600" text-anchor="middle" dominant-baseline="central">2</text>
+<rect x="568" y="75" width="87" height="48" rx="6" fill="#3d6577" stroke="#648396" stroke-width="1"/>
+<text x="611.5" y="99" fill="#fff" font-family="system-ui,sans-serif" font-size="21" font-weight="600" text-anchor="middle" dominant-baseline="central">3</text>
+<text x="566" y="152" fill="#cbd5df" font-family="system-ui,sans-serif" font-size="13" text-anchor="middle">3 windows · asymmetric</text>
+<path d="M668 73h18m-5 -5 5 5-5 5" stroke="#96a7b4" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="698" y="18" width="188" height="110" rx="7" fill="#20252a" stroke="#53616b"/>
+<rect x="703" y="23" width="86" height="47" rx="6" fill="#579e87" stroke="#84bda9" stroke-width="1"/>
+<text x="746" y="46.5" fill="#fff" font-family="system-ui,sans-serif" font-size="21" font-weight="600" text-anchor="middle" dominant-baseline="central">1</text>
+<rect x="794" y="23" width="87" height="47" rx="6" fill="#3d6577" stroke="#648396" stroke-width="1"/>
+<text x="837.5" y="46.5" fill="#fff" font-family="system-ui,sans-serif" font-size="21" font-weight="600" text-anchor="middle" dominant-baseline="central">2</text>
+<rect x="703" y="75" width="86" height="48" rx="6" fill="#3d6577" stroke="#648396" stroke-width="1"/>
+<text x="746" y="99" fill="#fff" font-family="system-ui,sans-serif" font-size="21" font-weight="600" text-anchor="middle" dominant-baseline="central">3</text>
+<rect x="794" y="75" width="87" height="48" rx="6" fill="#3d6577" stroke="#648396" stroke-width="1"/>
+<text x="837.5" y="99" fill="#fff" font-family="system-ui,sans-serif" font-size="21" font-weight="600" text-anchor="middle" dominant-baseline="central">4</text>
+<text x="792" y="152" fill="#cbd5df" font-family="system-ui,sans-serif" font-size="13" text-anchor="middle">4 windows · grid</text>
+</svg>
