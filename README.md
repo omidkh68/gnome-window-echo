@@ -4,7 +4,7 @@
 
 A native GNOME Shell extension that inherits the geometry of an existing window instead of making you drag, resize and reposition each new window.
 
-**Preview 0.1.0 · GNOME Shell 50 · Wayland-first · GPL-3.0-or-later**
+**Preview 0.2.0 (development) · GNOME Shell 50 · Wayland-first · GPL-3.0-or-later**
 
 ## Why Window Echo?
 
@@ -21,6 +21,18 @@ Unlike a layout restoration utility, this extension uses **currently open window
 | Hybrid (default) | Prefer the same app; otherwise use the last active eligible window. |
 
 If no eligible reference exists, the new window opens normally. Only windows on the active workspace are considered. Maximized state, monitor, size and position can be inherited independently. Attached dialogs, popups and fullscreen windows are protected. Standalone dialogs are ignored by default.
+
+## Adaptive Auto Tiling
+
+Enable **Auto Tiling** in Preferences, select applications using desktop IDs or WM classes (WezTerm is prefilled), then choose layouts from the visual previews. The toggle is off by default. All opted-in apps share the preset choices, but each application is tiled independently.
+
+| Count | Available layouts |
+| --- | --- |
+| 2 | Left/right or top/bottom |
+| 3 | Large top, bottom, left or right, plus two smaller tiles |
+| 4 | Four corners (2×2) |
+
+The first-created eligible window determines the monitor; windows fill the large slot first, then remaining slots in reading order. Layouts use the monitor's work area and configurable gap. The group reflows when eligible windows open or close or settings change. One window opens normally; when there are more than four, no new arrangement is applied. Closing back to 2–4 reflows. Only the active workspace is considered; minimized, fullscreen, dialogs and excluded applications are not tiled. If any group member cannot move/resize, the group is left alone. Manual adjustments are not continuously overridden. Applications not opted in retain normal inheritance. Minimum window sizes may limit exact tiling.
 
 ## Installation
 
@@ -64,6 +76,7 @@ Open Extensions → Window Echo → Preferences, or use the CLI command above. S
 
 - `extension.js`: listens to new window and map events, snapshots eligible reference windows, and applies placement once when the target appears.
 - `src/policy.js`: pure matching, exclusion and monitor-relative geometry functions.
+- `src/tiling.js`: shared adaptive layouts for runtime and preferences.
 - `prefs.js`: native GTK 4 / Libadwaita settings.
 - `schemas/`: persisted GSettings state.
 - `scripts/`: local validation, build and installation.
@@ -72,7 +85,7 @@ No network requests, telemetry, root privileges, automatic focus changes, or wor
 
 ## Compatibility and status
 
-This is an early preview targeting GNOME 50. The pure policy is unit-tested; schemas, source syntax, and ZIP packaging are checked. Real GNOME Shell 50 / Wayland integration is **not yet verified**. Application minimum sizes, fixed-size windows, tiling rules, scaling, hot-plug monitor changes, or other extensions may override placement. The extension attempts one placement rather than fighting the user or another window manager.
+This is an early preview targeting GNOME 50. The pure policy is unit-tested; schemas, source syntax, and ZIP packaging are checked. Basic inheritance was reported working on a real GNOME 50 / Wayland desktop. Adaptive tiling has not yet been verified on a physical GNOME desktop. Application minimum sizes, fixed-size windows, tiling rules, scaling, hot-plug monitor changes, or other extensions may override placement. The extension attempts one placement rather than fighting the user or another window manager.
 
 See [manual QA](docs/manual-qa.md) for the integration test matrix. Please report reproducible issues with your GNOME Shell version, session type and monitor layout.
 

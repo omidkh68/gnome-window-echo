@@ -7,7 +7,7 @@ stage=$(mktemp -d)
 trap 'rm -rf -- "$stage"' EXIT
 mkdir -p "$stage/src" "$stage/schemas"
 cp metadata.json extension.js prefs.js LICENSE "$stage/"
-cp src/policy.js "$stage/src/"
+cp src/policy.js src/tiling.js "$stage/src/"
 cp schemas/*.xml "$stage/schemas/"
 glib-compile-schemas --strict "$stage/schemas"
 rm -f "dist/$uuid.zip"
